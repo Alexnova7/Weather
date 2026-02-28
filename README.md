@@ -25,3 +25,11 @@ A compact Python tool that processes weather data for major cities in Azerbaijan
          **1. Install dependencies:**
          ```bash
          pip install pandas
+         
+### 📊 How it Looks
+| City | Temp (C) | Condition | Temp (F) |
+| :--- | :--- | :--- | :--- |
+| BAKU | 18 | Sunny | 64.4 |
+| GANJA | 15 | Cloudy | 59.0 |
+| SUMQAYIT | 17 | Windy | 62.6 |
+| GABALA | 12 | Rainy | 53.6 |
